@@ -1,0 +1,12 @@
+node_modules
+.next
+out
+dist
+coverage
+cache
+artifacts
+typechain-types
+.env
+.env.local
+deployments
+*.log
